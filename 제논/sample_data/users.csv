@@ -1,0 +1,16 @@
+user_id,name,email,phone,gender,birth_date,grade
+1001,홍길동,hong@example.com,010-1234-5678,M,1990-05-20,silver
+1002,김민지,minji@shop.com,010-2345-6789,F,1995-08-15,gold
+1003,이준호,invalid-email,010-3456-7890,M,1988-03-10,bronze
+1004,박서연,seo@test.com,010-4567-8901,F,2030-12-01,bronze
+1005,최정우,jungwoo@mail.com,01056789012,M,1992-07-22,silver
+1006,,nara@shop.com,010-6789-0123,F,1998-11-30,bronze
+1007,강태양,taeyang@sun.com,010-7890-1234,M,1985-04-18,vip
+1008,윤하늘,sky@cloud.com,010-8901-2345,F,2000-09-05,silver
+1009,임도현,dohyeon@test.com,010-9012-3456,M,1993-01-14,bronze
+1010,한소희,hong@example.com,010-0123-4567,F,1997-06-28,gold
+1011,조민준,minjun@xyz.com,010-1357-2468,M,2002-03-17,bronze
+1012,신유나,yuna@abc.com,010-2468-1357,F,1999-10-09,silver
+1013,오승환,bad@@email..com,010-3579-2468,X,1987-12-25,gold
+1014,류혜진,hyejin@store.com,010-4680-3579,F,1996-02-14,platinum
+1015,문재원,jaewon@web.com,010-5791-4680,M,2001-08-30,bronze
